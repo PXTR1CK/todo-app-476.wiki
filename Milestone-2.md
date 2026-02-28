@@ -14,7 +14,6 @@ February 27, 2026
 - Verified backend returns real task data
 
 ## Technical Decisions
-- Used InnoDB engine to support foreign keys and referential integrity
 - Used ENUM for status and priority to restrict allowed values
 - Added ON DELETE CASCADE to maintain data consistency
 - Structured backend into routes and controllers for maintainability
@@ -33,11 +32,11 @@ February 27, 2026
 - Resolved by cleaning environment and restarting services
 
 ## Status
-Database successfully created and tested.
-Backend connection to MySQL verified.
-Backend is fully runnable.
-Database queries functioning correctly.
-Ready for full-stack integration in Milestone 3.
+-Database successfully created and tested.
+-Backend connection to MySQL verified.
+-Backend is fully runnable.
+-Database queries functioning correctly.
+-Ready for full-stack integration in Milestone 3.
 
 ## System Architecture
 
